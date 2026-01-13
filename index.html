@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet&Style - Loja para Pets com Estilo</title>
+
+  <!-- Preload da imagem LCP -->
+  <link rel="preload" as="image" href="imagens/petestiloso.webp">
+
+  <!-- CSS compilado -->
+  <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex items-center justify-between p-4">
+
+      <div class="flex items-center space-x-3">
+        <img src="imagens/raw.png" alt="logo" width="40" height="40" class="object-contain">
+        <h1 class="text-2xl font-bold text-pink-600">Pet&Style</h1>
+      </div>
+
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#hero" class="hover:text-pink-600">Início</a></li>
+          <li><a href="#produtos" class="hover:text-pink-600">Produtos</a></li>
+          <li><a href="#depoimentos" class="hover:text-pink-600">Feedback</a></li>
+          <li><a href="#contato" class="hover:text-pink-600">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="bg-gray-100">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between p-6 md:p-12">
+
+      <div class="md:w-1/2 text-center md:text-left space-y-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900">
+          Estilo e conforto para o seu pet
+        </h2>
+        <p class="text-lg text-gray-600">
+          Produtos exclusivos que combinam moda e bem-estar para seu melhor amigo.
+        </p>
+        <a href="#produtos"
+          class="inline-block bg-pink-600 text-white px-6 py-3 rounded-lg hover:bg-pink-700 transition">
+          Ver Produtos
+        </a>
+      </div>
+
+      <div class="md:w-1/2 mt-6 md:mt-0 flex justify-center">
+        <img
+          src="imagens/petestiloso.webp"
+          alt="Imagem de um pet estiloso"
+          width="400"
+          height="400"
+          class="rounded-xl shadow-lg w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="py-12 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">
+      Nossos Produtos
+    </h2>
+
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+      <article class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+        <img src="imagens/produto1.webp" alt="Caminha estilosa para pets"
+          loading="lazy" width="300" height="300"
+          class="rounded-lg mb-4 mx-auto">
+        <h3 class="text-xl font-semibold text-pink-600">Caminha Confort</h3>
+        <p class="text-gray-600 mt-2">Caminha super estilosa e confortável.</p>
+      </article>
+
+      <article class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+        <img src="imagens/produto2.webp" alt="Brinquedo divertido para pets"
+          loading="lazy" width="300" height="300"
+          class="rounded-lg mb-4 mx-auto">
+        <h3 class="text-xl font-semibold text-pink-600">Brinquedo Divert+</h3>
+        <p class="text-gray-600 mt-2">Diversão garantida para seu pet.</p>
+      </article>
+
+      <article class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+        <img src="imagens/produto3.webp" alt="Coleira estilosa para pets"
+          loading="lazy" width="300" height="300"
+          class="rounded-lg mb-4 mx-auto">
+        <h3 class="text-xl font-semibold text-pink-600">Coleira Fashion</h3>
+        <p class="text-gray-600 mt-2">Estilo e segurança em um só produto.</p>
+      </article>
+
+      <article class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+        <img src="imagens/produto4.webp" alt="Acessório estiloso para pets"
+          loading="lazy" width="300" height="300"
+          class="rounded-lg mb-4 mx-auto">
+        <h3 class="text-xl font-semibold text-pink-600">Bandana Pet</h3>
+        <p class="text-gray-600 mt-2">Um toque de charme para o seu pet.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="bg-gray-50 py-12">
+    <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">
+      O que nossos clientes dizem
+    </h2>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-12 container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">
+      Fale Conosco
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="space-y-4">
+        <p class="text-lg"><strong>Email:</strong> contato@petstyle.com</p>
+        <p class="text-lg"><strong>Telefone:</strong> (11) 99999-9999</p>
+      </div>
+
+      <form class="bg-gray-50 shadow-md rounded-xl p-6 space-y-4">
+        <div>
+          <label for="nome" class="block font-medium text-gray-700">Nome:</label>
+          <input type="text" id="nome" required
+            class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-pink-500">
+        </div>
+
+        <div>
+          <label for="email" class="block font-medium text-gray-700">E-mail:</label>
+          <input type="email" id="email" required
+            class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-pink-500">
+        </div>
+
+        <div>
+          <label for="mensagem" class="block font-medium text-gray-700">Mensagem:</label>
+          <textarea id="mensagem" rows="4" required
+            class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-pink-600 text-white py-2 rounded-lg hover:bg-pink-700 transition">
+          Enviar
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-pink-600 text-white text-center py-6 mt-12">
+    <p>&copy; 2025 Pet&Style - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
